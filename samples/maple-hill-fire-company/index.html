@@ -10,6 +10,7 @@
 <link rel="icon" href="data:,">
 <link rel="stylesheet" href="../kit/fonts/fonts.css">
 <link rel="stylesheet" href="site.css">
+<link rel="preload" as="image" href="img/hero-lg.jpg" imagesrcset="img/hero-sm.jpg 620w, img/hero-lg.jpg 1000w" imagesizes="(min-width:860px) 40vw, 92vw">
 <script>try{var m=location.search.match(/theme=(dark|light)/),t=m?m[1]:localStorage.getItem("cct-theme");if(t==="dark"||t==="light")document.documentElement.setAttribute("data-theme",t)}catch(e){}</script>
 </head>
 <body>
@@ -28,24 +29,16 @@
     <p class="sub">No experience needed. We train you, gear you up, and you pick the role that fits your life.</p>
     <p><a class="cta" href="#join">See how to join</a> <a class="tel" href="#station">Station: (555) 014-0222</a></p>
   </div>
-  <figure class="hero-art" aria-hidden="true">
-    <svg viewBox="0 0 360 260"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-      <path d="M20 230 H340"/>
-      <path d="M40 230 V110 L120 70 L200 110 V230"/>
-      <path d="M70 230 V150 H170 V230"/><path d="M70 170 H170 M70 190 H170 M70 210 H170" opacity=".45"/>
-      <path d="M100 120 h40 v22 h-40z"/><path d="M120 120 v22" opacity=".5"/>
-      <path d="M120 70 V48 M110 48 h20 v-12 h-20z"/>
-      <path d="M220 230 V170 H312 l20 28 V230"/><path d="M232 182 h40 v20 h-40z"/><path d="M286 182 h16 l12 18 h-28z"/>
-      <circle cx="246" cy="232" r="14"/><circle cx="310" cy="232" r="14"/>
-      <path d="M224 160 L330 132" /><path d="M236 157 l4 -16 M256 152 l4 -16 M276 146 l4 -16 M296 141 l4 -16 M316 136 l4 -16" opacity=".55"/>
-    </g><text x="120" y="102" text-anchor="middle" font-size="12" fill="currentColor" font-family="Archivo,system-ui,sans-serif" letter-spacing="2">STATION 2</text></svg>
+  <figure class="hero-photo">
+    <div class="frame"><img src="img/hero-lg.jpg" srcset="img/hero-sm.jpg 620w, img/hero-lg.jpg 1000w" sizes="(min-width:860px) 40vw, 92vw" width="1000" height="1075" alt="A volunteer firefighter in turnout gear and a yellow helmet standing at the side of an engine" fetchpriority="high"></div>
+    <figcaption>Drill night, Station 2</figcaption>
   </figure>
 </section>
 
 <section id="join" class="join">
   <h2>How to join</h2>
   <p class="lede">Four steps, about six weeks from first visit to first call.</p>
-  <ol class="steps">
+  <ol class="reveal steps">
     <li><span>1</span><h3>Stop by on a Tuesday</h3><p>Drill night is 7 PM. Meet the crew, see the trucks, ask anything.</p></li>
     <li><span>2</span><h3>Fill out one form</h3><p>A short application and a background check. We help with both.</p></li>
     <li><span>3</span><h3>Train with us</h3><p>Basic firefighter or EMT courses, paid for by the company.</p></li>
@@ -53,29 +46,43 @@
   </ol>
   <div class="roles">
     <h3>Not ready to fight fire? There's a role for you.</h3>
-    <ul><li>Interior firefighter</li><li>Driver and pump operator</li><li>EMT and first aid</li><li>Fire police and traffic</li><li>Fundraising and events</li><li>Junior members, ages 16-17</li></ul>
+    <p class="pick-q">What sounds most like you?</p>
+    <div class="pick" role="group" aria-label="Find a role">
+      <button type="button" data-r="fire" aria-pressed="false">I want to be on the line</button>
+      <button type="button" data-r="drive" aria-pressed="false">I like trucks and tools</button>
+      <button type="button" data-r="med" aria-pressed="false">I'm good in a crisis</button>
+      <button type="button" data-r="help" aria-pressed="false">I can give a few hours a month</button>
+    </div>
+    <ul class="role-list"><li data-r="fire">Interior firefighter</li><li data-r="drive">Driver and pump operator</li><li data-r="med">EMT and first aid</li><li data-r="drive help">Fire police and traffic</li><li data-r="help">Fundraising and events</li><li data-r="fire help">Junior members, ages 16-17</li></ul>
+    <p class="pick-a" aria-live="polite"></p>
   </div>
   <p><button type="button" class="cta sample-btn">Send me the application</button></p>
 </section>
 
 <section id="news" class="news">
   <h2>News and events</h2>
-  <div class="cards">
+  <div class="reveal cards">
     <article><time datetime="2027-01-16">Jan 16</time><h3>Pancake breakfast</h3><p>8 to 11 AM at the station. All proceeds go to new hose.</p></article>
     <article><time datetime="2027-01-26">Jan 26</time><h3>Open drill night</h3><p>Curious about joining? Come watch, no sign-up needed.</p></article>
     <article><time datetime="2027-02-07">Feb 7</time><h3>Smoke detector check</h3><p>We'll test and replace batteries for seniors in town, free.</p></article>
   </div>
 </section>
 
+<section class="strip" aria-label="Photos from the company">
+  <figure class="reveal"><img src="img/scene-lg.jpg" srcset="img/scene-sm.jpg 560w, img/scene-lg.jpg 900w" sizes="(min-width:760px) 31vw, 80vw" width="900" height="1125" loading="lazy" alt="Firefighters swapping air tanks on a front lawn after a house fire"><figcaption>Swapping air bottles after a house fire</figcaption></figure>
+  <figure class="reveal"><img src="img/brush-lg.jpg" srcset="img/brush-sm.jpg 560w, img/brush-lg.jpg 900w" sizes="(min-width:760px) 31vw, 80vw" width="900" height="1125" loading="lazy" alt="A firefighter walking through smoke during a brush fire in the woods"><figcaption>Brush fire season starts in April</figcaption></figure>
+  <figure class="reveal"><img src="img/bay-lg.jpg" srcset="img/bay-sm.jpg 560w, img/bay-lg.jpg 900w" sizes="(min-width:760px) 31vw, 80vw" width="900" height="1125" loading="lazy" alt="The empty apparatus bay of a fire station at night with the lights on"><figcaption>The bay at 2 AM, ready to roll</figcaption></figure>
+</section>
+
 <section id="what" class="what">
   <h2>What we do</h2>
-  <div class="grid">
+  <div class="reveal grid">
     <div><h3>Fire response</h3><p>House fires, brush fires and alarms, around the clock.</p></div>
     <div><h3>Medical calls</h3><p>Our EMTs are often first on scene before the ambulance.</p></div>
     <div><h3>Car accidents</h3><p>Extrication tools and traffic control on Route 7.</p></div>
     <div><h3>In the community</h3><p>School visits, safety talks and the summer field day.</p></div>
   </div>
-  <p class="stat"><strong>412</strong> calls answered last year by <strong>38</strong> volunteers.</p>
+  <p class="stat"><strong class="count" data-to="412">412</strong> calls answered last year by <strong class="count" data-to="38">38</strong> volunteers.</p>
 </section>
 
 <section id="station" class="station">
@@ -90,7 +97,7 @@
   </div>
 </section>
 </main>
-<footer class="foot"><p>Maple Hill Volunteer Fire Company No. 2 is a made-up department. Example design by <a href="https://collarcitytechhelp.com/">Collar City Tech Help</a>.</p></footer>
+<footer class="foot"><p>Maple Hill Volunteer Fire Company No. 2 is a made-up department. Photos from Unsplash (see CREDITS.md).</p><p class="cct-foot">Sample by <a href="https://collarcitytechhelp.com/websites/">Collar City Tech Help</a> &middot; Based in Troy, NY &middot; Mail: PO Box 182, Waterford, NY 12188 &middot; <a href="https://collarcitytechhelp.com/privacy/">Privacy</a> &middot; <a href="https://collarcitytechhelp.com/terms/">Terms</a> &middot; <a href="https://collarcitytechhelp.com/refunds/">Refunds</a><br>Designed and built by Alex.</p></footer>
 <script src="site.js"></script>
 </body>
 </html>
