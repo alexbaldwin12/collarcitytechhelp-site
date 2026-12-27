@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>Maple Hill Fire Company | Example design - not a real client</title>
+<meta name="description" content="A sample volunteer fire company website built by Collar City Tech Help for a made-up department.">
+<meta name="robots" content="noindex">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../kit/fonts/fonts.css">
+<link rel="stylesheet" href="site.css">
+<script>try{var m=location.search.match(/theme=(dark|light)/),t=m?m[1]:localStorage.getItem("cct-theme");if(t==="dark"||t==="light")document.documentElement.setAttribute("data-theme",t)}catch(e){}</script>
+</head>
+<body>
+<div class="cct-bar"><strong>Example design - not a real client.</strong> Sample site by <a href="https://collarcitytechhelp.com/">Collar City Tech Help</a>: made-up fire company.</div>
+<div class="alert" role="note"><strong>Emergency? Call 911.</strong> This site is not monitored for emergencies.</div>
+<header class="top">
+  <a class="mark" href="#top"><span class="badge" aria-hidden="true">MH</span><span>Maple Hill<br><small>Volunteer Fire Company No. 2</small></span></a>
+  <nav aria-label="Main"><a href="#join">Join</a><a href="#news">News</a><a href="#what">What we do</a><a href="#station">Station</a></nav>
+  <button type="button" class="mode" id="mode" aria-pressed="false"><span id="modeLabel">Dark</span></button>
+</header>
+<main id="top">
+<section class="hero">
+  <div class="hero-text">
+    <p class="kick">Serving Maple Hill since 1931 &middot; all volunteer</p>
+    <h1>Your neighbors answer the call. You could be one of them.</h1>
+    <p class="sub">No experience needed. We train you, gear you up, and you pick the role that fits your life.</p>
+    <p><a class="cta" href="#join">See how to join</a> <a class="tel" href="#station">Station: (555) 014-0222</a></p>
+  </div>
+  <figure class="hero-art" aria-hidden="true">
+    <svg viewBox="0 0 360 260"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M20 230 H340"/>
+      <path d="M40 230 V110 L120 70 L200 110 V230"/>
+      <path d="M70 230 V150 H170 V230"/><path d="M70 170 H170 M70 190 H170 M70 210 H170" opacity=".45"/>
+      <path d="M100 120 h40 v22 h-40z"/><path d="M120 120 v22" opacity=".5"/>
+      <path d="M120 70 V48 M110 48 h20 v-12 h-20z"/>
+      <path d="M220 230 V170 H312 l20 28 V230"/><path d="M232 182 h40 v20 h-40z"/><path d="M286 182 h16 l12 18 h-28z"/>
+      <circle cx="246" cy="232" r="14"/><circle cx="310" cy="232" r="14"/>
+      <path d="M224 160 L330 132" /><path d="M236 157 l4 -16 M256 152 l4 -16 M276 146 l4 -16 M296 141 l4 -16 M316 136 l4 -16" opacity=".55"/>
+    </g><text x="120" y="102" text-anchor="middle" font-size="12" fill="currentColor" font-family="Archivo,system-ui,sans-serif" letter-spacing="2">STATION 2</text></svg>
+  </figure>
+</section>
+
+<section id="join" class="join">
+  <h2>How to join</h2>
+  <p class="lede">Four steps, about six weeks from first visit to first call.</p>
+  <ol class="steps">
+    <li><span>1</span><h3>Stop by on a Tuesday</h3><p>Drill night is 7 PM. Meet the crew, see the trucks, ask anything.</p></li>
+    <li><span>2</span><h3>Fill out one form</h3><p>A short application and a background check. We help with both.</p></li>
+    <li><span>3</span><h3>Train with us</h3><p>Basic firefighter or EMT courses, paid for by the company.</p></li>
+    <li><span>4</span><h3>Ride your first call</h3><p>You'll start next to an experienced member, never alone.</p></li>
+  </ol>
+  <div class="roles">
+    <h3>Not ready to fight fire? There's a role for you.</h3>
+    <ul><li>Interior firefighter</li><li>Driver and pump operator</li><li>EMT and first aid</li><li>Fire police and traffic</li><li>Fundraising and events</li><li>Junior members, ages 16-17</li></ul>
+  </div>
+  <p><button type="button" class="cta sample-btn">Send me the application</button></p>
+</section>
+
+<section id="news" class="news">
+  <h2>News and events</h2>
+  <div class="cards">
+    <article><time datetime="2027-01-16">Jan 16</time><h3>Pancake breakfast</h3><p>8 to 11 AM at the station. All proceeds go to new hose.</p></article>
+    <article><time datetime="2027-01-26">Jan 26</time><h3>Open drill night</h3><p>Curious about joining? Come watch, no sign-up needed.</p></article>
+    <article><time datetime="2027-02-07">Feb 7</time><h3>Smoke detector check</h3><p>We'll test and replace batteries for seniors in town, free.</p></article>
+  </div>
+</section>
+
+<section id="what" class="what">
+  <h2>What we do</h2>
+  <div class="grid">
+    <div><h3>Fire response</h3><p>House fires, brush fires and alarms, around the clock.</p></div>
+    <div><h3>Medical calls</h3><p>Our EMTs are often first on scene before the ambulance.</p></div>
+    <div><h3>Car accidents</h3><p>Extrication tools and traffic control on Route 7.</p></div>
+    <div><h3>In the community</h3><p>School visits, safety talks and the summer field day.</p></div>
+  </div>
+  <p class="stat"><strong>412</strong> calls answered last year by <strong>38</strong> volunteers.</p>
+</section>
+
+<section id="station" class="station">
+  <div>
+    <h2>Station 2</h2>
+    <p>14 Orchard Road, Maple Hill<br>Business line (not for emergencies): <a href="#station" class="tel">(555) 014-0222</a></p>
+    <p>Drill night: Tuesdays, 7 PM<br>Monthly meeting: first Monday, 7:30 PM</p>
+  </div>
+  <div class="call">
+    <p class="big">Emergency?</p>
+    <p class="nine">Call 911</p>
+  </div>
+</section>
+</main>
+<footer class="foot"><p>Maple Hill Volunteer Fire Company No. 2 is a made-up department. Example design by <a href="https://collarcitytechhelp.com/">Collar City Tech Help</a>.</p></footer>
+<script src="site.js"></script>
+</body>
+</html>
